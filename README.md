@@ -67,6 +67,11 @@
   <img src="https://skillicons.dev/icons?i=idea" width="90" height="90" />
   <img src="https://skillicons.dev/icons?i=postman" width="90" height="90" />
   <img src="https://skillicons.dev/icons?i=firebase" width="90" height="90" />
+  <img src="https://skillicons.dev/icons?i=python" width="90" height="90" />
+  <img src="https://skillicons.dev/icons?i=typescript" width="90" height="90" />
+  <img src="https://skillicons.dev/icons?i=fastapi" width="90" height="90" />
+
+
 </p>
 
 
